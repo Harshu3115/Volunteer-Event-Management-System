@@ -22,21 +22,13 @@ A web-based Volunteer Management System built using Spring Boot to manage volunt
 ---
 
 ## Screenshots
-User-registration
-<img width="770" height="499" alt="user-registration" src="https://github.com/user-attachments/assets/a5a05ce7-1dea-42ea-bfcb-42cd383168a0" />
+Organizer Dashboard
 
-New Evenet Create
-<img width="1594" height="654" alt="New-Event" src="https://github.com/user-attachments/assets/238ad407-2bd8-45e6-bed1-24c5cfe87f41" />
+<img width="1919" height="930" alt="image" src="https://github.com/user-attachments/assets/b9173eb7-b11d-4f04-b777-158e243c920a" />
 
+Volunteer Dashboard
 
-Register Event
-<img width="1465" height="748" alt="Register-Event" src="https://github.com/user-attachments/assets/49aa1907-f10a-4e7d-8148-80af65857743" />
-
-Unregister Event
-<img width="1414" height="742" alt="unregister-event" src="https://github.com/user-attachments/assets/07944292-410a-4bec-b0b2-b902d0fa083f" />
-
-Event Reminder
-<img width="1501" height="750" alt="Screenshot 2026-01-12 183646" src="https://github.com/user-attachments/assets/70a6452f-2848-4512-823f-766e308b5c50" />
+<img width="1918" height="933" alt="Screenshot 2026-08-11 164216" src="https://github.com/user-attachments/assets/993c6396-35e6-4199-a2fb-22c9a37bc20c" />
 
 
 ## ⚙️ How to Run
