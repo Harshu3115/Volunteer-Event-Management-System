@@ -1,0 +1,82 @@
+```gitignore
+# ================================
+# Logs
+# ================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ================================
+# Node.js
+# ================================
+node_modules/
+
+# Frontend build files
+dist/
+dist-ssr/
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment files
+*.local
+.env
+.env.*
+
+# ================================
+# Java / Spring Boot / Maven
+# ================================
+target/
+*.class
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# ================================
+# IDE - VS Code
+# ================================
+.vscode/
+!.vscode/extensions.json
+
+# ================================
+# IDE - IntelliJ IDEA
+# ================================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ================================
+# IDE - Eclipse / STS
+# ================================
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated/
+
+# ================================
+# NetBeans
+# ================================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# ================================
+# OS
+# ================================
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+```

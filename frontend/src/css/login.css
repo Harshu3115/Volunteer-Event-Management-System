@@ -1,0 +1,191 @@
+/* ==========================
+   Login Page
+========================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f7fb;
+}
+
+.login-page {
+    background: linear-gradient(135deg, #f8fafc, #eef5ff);
+}
+
+/* ==========================
+   Login Card
+========================== */
+
+.login-form-container {
+    padding: 45px;
+    border-radius: 22px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+    transition: .3s;
+}
+
+.login-form-container:hover {
+    transform: translateY(-4px);
+}
+
+/* ==========================
+   Icon
+========================== */
+
+.icon-wrapper {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: rgba(25, 135, 84, .1);
+}
+
+/* ==========================
+   Inputs
+========================== */
+
+.form-control {
+
+    height: 55px;
+    border-radius: 12px !important;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.form-control:focus {
+
+    border-color: #198754 !important;
+
+    box-shadow: 0 0 0 .2rem rgba(25,135,84,.15);
+}
+
+.form-label {
+
+    font-weight: 600;
+}
+
+.password-toggle {
+
+    cursor: pointer;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.login-btn {
+
+    height: 55px;
+
+    border-radius: 12px;
+
+    transition: .3s;
+}
+
+.login-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 18px rgba(25,135,84,.25);
+}
+
+.create-account-btn {
+
+    height: 55px;
+
+    border-radius: 12px;
+
+    transition: .3s;
+}
+
+.create-account-btn:hover {
+
+    background: #198754;
+
+    color: white;
+}
+
+/* ==========================
+   Checkbox
+========================== */
+
+.checkbox-custom {
+
+    cursor: pointer;
+}
+
+/* ==========================
+   Links
+========================== */
+
+.hover-underline {
+
+    transition: .3s;
+}
+
+.hover-underline:hover {
+
+    text-decoration: underline !important;
+}
+
+/* ==========================
+   Success & Error
+========================== */
+
+.alert {
+
+    border-radius: 12px;
+}
+
+/* ==========================
+   Animation
+========================== */
+
+.animate-slide-down {
+
+    animation: slideDown .4s ease;
+}
+
+@keyframes slideDown {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-15px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+    .login-form-container{
+
+        padding:30px;
+    }
+
+    h2{
+
+        font-size:28px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .login-form-container{
+
+        padding:22px;
+    }
+
+}
